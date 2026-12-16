@@ -1,0 +1,52 @@
+[
+  {
+    "titre": "Les Chants sahéliens des Damnés",
+    "auteur": "Dr Sigame Boubacar Maïga",
+    "categorie": "Essai",
+    "resume": "Une adaptation de La Divine Comédie de Dante Alighieri, transposée dans les réalités contemporaines du Sahel. Entre mémoire, éthique et libre arbitre, une méditation sur la condition humaine et la quête de justice.",
+    "cover": "images/chants-saheliens-des-damnes.jpg",
+    "prix": "10 €",
+    "isbn": "978-99952-942-8-1",
+    "lien": ""
+  },
+  {
+    "titre": "Identité coloniale de l’Afrique moderne",
+    "auteur": "Sigame Boubacar Maïga",
+    "categorie": "Essai",
+    "resume": "Penser une civilisation africaine oblige à reformuler les termes d’une réelle réflexion sur l’homme africain et son histoire, loin de l’idéologie sociologique et du sentimentalisme subjectif.",
+    "cover": "images/identite-coloniale-afrique-moderne.jpg",
+    "prix": "15 €",
+    "isbn": "978-99952-942-3-6",
+    "lien": ""
+  },
+  {
+    "titre": "De la dignité humaine",
+    "auteur": "Sigame Boubacar Maïga et Appolinaire Dembele",
+    "categorie": "Essai",
+    "resume": "Un essai à deux voix sur la dignité de l’homme, en dialogue avec le Discours sur la dignité de l’homme de Pic de la Mirandole.",
+    "cover": "images/de-la-dignite-humaine.jpg",
+    "prix": "",
+    "isbn": "",
+    "lien": ""
+  },
+  {
+    "titre": "Le Journal d’un enfant",
+    "auteur": "Drissa Fofana",
+    "categorie": "Poésie",
+    "resume": "Recueil de 40 poèmes nostalgiques qui retracent les premiers sentiments de la vie : l’espoir, la joie, la crainte, la nostalgie. Chaque poème, écrit dans un langage codé, reste ouvert à toutes les interprétations.",
+    "cover": "images/journal-d-un-enfant.jpg",
+    "prix": "10 €",
+    "isbn": "978-99952-942-4-3",
+    "lien": ""
+  },
+  {
+    "titre": "Exhumation",
+    "auteur": "Drissa Fofana",
+    "categorie": "Poésie",
+    "resume": "Recueil de 41 poèmes des années de jeunesse (1998-2004). Des mémoires tristes, douces et mélancoliques, déterrées dans des vers où chaque lecteur peut reconnaître ses propres théâtres.",
+    "cover": "images/exhumation.jpg",
+    "prix": "10 €",
+    "isbn": "",
+    "lien": ""
+  }
+]
