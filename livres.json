@@ -48,5 +48,15 @@
     "prix": "10 €",
     "isbn": "",
     "lien": ""
+  },
+  {
+    "titre": "De la dignité humaine",
+    "auteur": "Dr Sigame Boubacar MAIGA",
+    "categorie": "Essai",
+    "resume": "Dans cet essai philosophique, juridique et sociopolitique, le Dr Sigame Boubacar Maïga examine la notion de dignité humaine à travers ses fondements théoriques, ses évolutions historiques et ses enjeux contemporains. L'ouvrage interroge la manière dont ce principe, érigé en valeur universelle et absolue, se confronte aux réalités sociales, politiques et morales.",
+    "cover": "images/de-la-dignite-humaine.jpg",
+    "prix": "",
+    "isbn": "",
+    "lien": ""
   }
 ]
